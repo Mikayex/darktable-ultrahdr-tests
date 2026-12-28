@@ -1,5 +1,7 @@
 # UltraHDR test images for darktable
 
+**[Compare the images online](https://mikayex.github.io/darktable-ultrahdr-tests/)**
+
 RAW files, darktable edits and exports I used to compare two ways of making UltraHDR JPEGs (a normal SDR JPEG plus a gain map):
 
 - the native export from [PR #21458](https://github.com/darktable-org/darktable/pull/21458)
@@ -65,7 +67,9 @@ The SDR and HDR versions come from the same edit, only the output peak changes.
 
 ## Viewing
 
-You need an HDR screen and a viewer that supports gain maps, otherwise you'll only see the SDR version. Google Photos on Android works. Viewers don't all render gain maps the same way, so check in a second one if the colours look off.
+The [comparison page](https://mikayex.github.io/darktable-ultrahdr-tests/) lets you compare the three versions of each photo (switch, slider or side by side). It also works from a local copy of this repository, just open `index.html` in a browser.
+
+You need an HDR screen and a viewer that supports gain maps, otherwise you'll only see the SDR version. Google Photos on Android works. The files only have ISO 21496-1 gain map metadata, so older viewers and browsers may show them in SDR. Viewers don't all render gain maps the same way, so check in a second one if the colours look off.
 
 ## License
 
