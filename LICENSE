@@ -1,0 +1,17 @@
+Copyright (c) 2024-2026 Thomas Laroche
+
+Unless listed below, the photos, darktable edits (XMP files), exported images
+and documentation in this repository are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+Summary:      https://creativecommons.org/licenses/by-nc/4.0/
+Full license: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Not covered by this license:
+
+- hlrecovery.arw and the images exported from it (output/hlrecovery_*)
+- mire1.cr2 and the images exported from it (output/mire1_*)
+
+These two RAW files come from the darktable integration tests and belong to
+their respective authors:
+https://github.com/darktable-org/darktable-tests/tree/master/images
